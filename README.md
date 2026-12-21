@@ -16,6 +16,7 @@ release sequence is implied.
 | `iPhone11,8` | [18.7.10 (22H373) → 18.7.10 (22H374)](diffs/18_7_10_22H373_vs_18_7_10_22H374/README.md) | [provenance](manifests/18_7_10_22H373_vs_18_7_10_22H374.json) |
 | `iPhone11,8` | [18.7.10 (22H374) → 18.7.11 (22H384)](diffs/18_7_10_22H374_vs_18_7_11_22H384/README.md) | [provenance](manifests/18_7_10_22H374_vs_18_7_11_22H384.json) |
 | `iPhone11,8` | [18.7.11 (22H384) → 18.7.12 (22H390)](diffs/18_7_11_22H384_vs_18_7_12_22H390/README.md) | [provenance](manifests/18_7_11_22H384_vs_18_7_12_22H390.json) |
+| `iPhone11,8` | [18.7.12 (22H390) → 18.7.13 (22H401)](diffs/18_7_12_22H390_vs_18_7_13_22H401/README.md) | [provenance](manifests/18_7_12_22H390_vs_18_7_13_22H401.json) |
 | `iPhone11,8` | [18.7.1 (22H31) → 18.7.2 (22H124)](diffs/18_7_1_22H31__vs_18_7_2_22H124/README.md) | [provenance](manifests/18_7_1_22H31__vs_18_7_2_22H124.json) |
 | `iPhone11,8` | [18.7.6 (22H320) → 18.7.7 (22H340)](diffs/18_7_6_22H320__vs_18_7_7_22H340/README.md) | [provenance](manifests/18_7_6_22H320__vs_18_7_7_22H340.json) |
 | `iPhone11,8` | [18.7.7 (22H333) → 18.7.7 (22H340)](diffs/18_7_7_22H333__vs_18_7_7_22H340/README.md) | [provenance](manifests/18_7_7_22H333__vs_18_7_7_22H340.json) |
